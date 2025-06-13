@@ -1,93 +1,60 @@
-Salvatore Naro è un software engineer specializzato in intelligenza artificiale e designer, con competenze elevate in Python, Pandas, TensorFlow, PyTorch, Keras, NumPy, Matplotlib, SQLite3, Flask,SciPy, customtkinter, tkinter, PyQt5, React, Three.js, GSAP, Vue e Unreal Engine. I suoi progetti, tra cui Chat-B, Rocket-B, Array, Giochi, My Portfolio, Archimede, Journey e Town City, dimostrano il suo talento.
+Salvatore Naro è un programmatore specializzato in intelligenza artificiale e designer con competenze avanzate  in data analisi,machine-learning, deep-learning e progettazione Ui-UX.
 
-Progetti Principali
+Linguaggi di Programmazione 👨‍💻
+~Python
+~JavaScript
+~C++
 
-Chat-B è il progetto principale di Salvatore Naro un’intelligenza artificiale conversazionale progettata per fornire risposte naturali e utili. È stata addestrata su un vasto corpus di dati utilizzando TensorFlow, PyTorch e Keras, implementando tecniche di NLP. Chat-B è in grado di comprendere domande complesse e generare risposte coerenti, dimostrando le competenze di Salvatore nel machine learning e la sua visione di rendere la tecnologia accessibile.
+Linguaggi Markup 💎
+~Html
+~Css
 
-Rocket-B è una simulazione dell’atterraggio di un razzo, realizzata con Python, NumPy, Matplotlib e TensorFlow. Salvatore ha calcolato la traiettoria e visualizzato il percorso con un grafico professionale e animato, esplorando come la programmazione possa essere applicata a problemi aerospaziali. Questo progetto riflette la sua curiosità scientifica e la capacità di combinare codice e visualizzazione.
+•Python 🐍
+~ Pandas, TensorFlow, PyTorch, Keras, NumPy, Matplotlib, SQLite3, Flask, Customtkinter, Tkinter, PyQt5, Os, SyS, Threading, Logging,
+Ping3,Subprocess,SciPy,Asyncio, Pyperclip,Csv,
+Smtplib, Requests, Cmath, Theano , Scikit-learn,ping3,ecc..
 
-Array è un’applicazione che analizza array numerici selezionati dall’utente, calcolando statistiche e visualizzando i risultati con un grafico. Sviluppata con Python, NumPy, Pandas, Matplotlib e customtkinter, offre un’interfaccia intuitiva e funzionalità come l’esportazione dei dati. Array dimostra l’esperienza di Salvatore nell’analisi dei dati e nel design UI/UX.
+•Certificazioni 📄
 
-Il portfolio digitale di Salvatore, creato con Three.js e GSAP, offre un’esperienza 3D unica. Gli utenti possono esplorare i suoi lavori attraverso un ambiente animato, con transizioni fluide che mostrano la sua abilità nel combinare codice e design.
+~AWS Certificate: Foundamentals  of Machine Learning and Artificial Intelligence 
 
-Salvatore ha ricostruito Archimede Alunni con React, modernizzando l’interfaccia e migliorando l’usabilità. Questo progetto dimostra le sue competenze nello sviluppo web e nel design UI/UX.
+~AWS Certificate: Planning a Machine Learning Project
 
-Journey racconta il percorso personale di Salvatore attraverso esperienze 3D, utilizzando React, Three.js e GSAP. Gli utenti navigano in scene animate che rappresentano la sua storia, unendo storytelling e tecnologia.
+~AWS Certificate: Cybersecurity for Small Business Owners
 
-Salvatore ha creato una città 3D interattiva con Three.js, dove gli utenti possono esplorare edifici e strade animati. Town City è un progetto complesso che mostra la sua capacità di gestire esperienze digitali immersive.
+~OpenCv Certificate: Keras Tensorflow Developer 
 
-Descrizione approfondita di chat-b e town-city e rocket-b:
+~Boolean Certificate: Web Development 
 
-Chi è Chat-B?
-Chat-B è un progetto che ha creato Salvatore Naro, un giovane sviluppatore italiano, appassionato di intelligenza artificiale (AI) e design digitale.
-Cosa fa Chat-B?
-Chat-B é un Ai conversazionale progettata per rispondere a qualsiasi domanda che gli si pone.É stata creata per simulare una conversazione naturale grazie al suo addestramento.
+~Aulab Certificate: Web Designer
 
-Linguaggi e librerie usate
+~Google Badge:  1
 
--Tensorflow: Salvatore ha usato tensorflow perché è una delle librerie più potenti per il machine learning e il deep-learning, adatta per addestrare e creare una rete neurale per generare risposte all’utente.Inoltre,Salvatore ha utilizzato tensorflow per gestire dataset di grandi dimensioni.
+~Microsoft Badge: 22
 
--Pytorch:Salvatore ha utilizzato tale liberia perché è un’altra libreria per il deep-learning.E stata usata per gestire i debug e per ottimizzare la rete creata con tensorflow e keras.
+~ Certificate : Microsoft PowerPoint (advanced)
 
--Numpy:Salvatore ha usato numpy una delle librerie  fondamentali per le operazioni numeriche per gestire i dati numerici necessari esempio per  preprocessare gli input testuali trasformandoli in vettori numerici é per manipolare i dati di input e output.
+• Competenze🖥️
+~Data-Analisi
+~Data-Scientist
+-Machine-learning
+-Deep-learning
+-Designer
+-Web Developer 
+- Intelligenza Artificiale
 
--Keras: Salvatore ha usato keras,integrata in tensorflow, per costruire e addestrare modelli di deep-learning molto più semplice.
+• Lingua:
+~ Italiano 🇮🇹
+~ Inglese 🏴󠁧󠁢󠁥󠁮󠁧󠁿
 
--Pandas:Salvatore ha usato pandas per gestire i dati dell’addestramento del modello conversazionale in modo strutturato. Pandas è una libreria Python per l’analisi e la manipolazione dei dati e l’ha aiutato per caricare, pulire e preprocessare dataset di conversazioni che ha usato per addestrare Chat-B. 
-
--Scipy: Salvatore ha usato SciPy per eseguire calcoli complessi e ottimizzazioni dei parametri e per preprocessare i dati in modo più avanzato, come applicare trasformazioni statistiche e calcolare metriche.
--Flask:Salvatore ha utilizzato flask per rendere chat- b accessibile tramite un interfaccia web e per far comunicare la parte backend al frontend(HTML)
-
--HTML CSS JS: Salvatore ha usato html,css,js per l’interfaccia grafica dell’ai.
-
-Town City
-
-Town City é un progetto creato da Salvatore Naro.
-
-Descrizione
-
-Town City è un’esperienza digitale immersiva che unisce il mondo del web design 3D con l’interattività dinamica. È un progetto che trasforma il concetto di portfolio  in una piccola città virtuale. L’utente può esplorare liberamente, interagendo con edifici, strade ed elementi animati, scoprendo contenuti in modo intuitivo e coinvolgente. L’obiettivo è offrire un’esperienza non solo visivamente d’impatto, ma anche fluida e interattiva.
-
-Tecnologie utilizzate e motivazione:
-
-•Three.js
-Usato per costruire l’ambiente 3D e dare vita alla città virtuale. È una delle librerie WebGL più potenti e flessibili, perfetta per modellare e animare mondi tridimensionali direttamente nel browser. Con Three.js ha potuto creare edifici, strade, texture realistiche, luci e ombre dinamiche, garantendo un esperienza visiva unica e incredibile.
-
-•GSAP 
-Usato per gestire le animazioni fluide e complesse all’interno della scena, come transizioni, movimenti della camera, interazioni utente e dettagli animati degli elementi della città. GSAP è noto per la sua precisione, le performance elevate e il pieno controllo sulle timeline animate.
-
-•React
-Utilizzato per gestire l’interfaccia utente, i componenti dinamici e lo stato dell’app. Ha permesso di costruire e integrare facilmente elementi 2D o UI (come finestre, menù o popup) nel contesto 3D.
-
-•Vue.js
-Integrato per alcune componenti più reattivi e animati. Vue è stato utile in sezioni dove la logica era più leggera ma comunque dinamica, offrendo un’alternativa veloce ed efficiente per elementi secondari.
-
-Rocket-B
-
-Rocket-B é un progetto creato da Salvatore Naro per calcolare la traiettoria della partenza e dell’atterraggio in tempo reale.
-
-Linguaggio usato:
-Python
-
-Librerie usate:
--Numpy:Ho usato numpy per i calcoli scientifici complessi(forze,spinta,attrito,gravita,formule)e gestione efficienti di vettori e matrici fondamentali per simulare il moto tridimensionale del razzo.
-
--Matplotlib:Ho usato matplotlib per visualizzare la traiettoria in tempo reale.
-
--Tensorflow:Ho usato tensorflow per allenare e modellare la rete neurale per prevedere l’andamento futura della traiettoria basandosi su input scientifici e per implementare algoritmi di ottimizzazione per migliorare i parametri del volo (es. inclinazione iniziale, potenza del motore).
--Pytorch:Ho usato Pytorch per migliorare i calcoli sui tensori e prevedere i vari debug e ottimizzare il modello.
-
-Designer
-
-Salvatore Naro é appassionato di designer e combina una serie di tecnologia con la sua creatività per realizzare contenuti grafici come questi:
-![SalvatoreRoom](https://github.com/user-attachments/assets/fea94ef3-4b09-4880-bf65-638c04fbfeb3)
-![IMG_0999](https://github.com/user-attachments/assets/07b1e99f-f354-4a63-8b61-37efb653eb80)
-Salvatore Naro utilizza come tecnologie per creare questi capolavori:
-Canva,Blender,AutoCad,PowerPoint,
-Adobe,Ae , Unreal Engine.
-
-Linkedin: Salvatore Naro
-X:Salvatore Naro
+• UI/UX Design: 
+~ Adobe
+~Canva
+~ Figma 
 
 
+• Produttività & Comunicazioni:
+~ PowerPoint 
+~Word
+~Excel
 
