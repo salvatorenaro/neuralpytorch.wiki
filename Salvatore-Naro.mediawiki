@@ -1,60 +1,113 @@
-Salvatore Naro è un programmatore specializzato in intelligenza artificiale e designer con competenze avanzate  in data analisi,machine-learning, deep-learning e progettazione Ui-UX.
+Salvatore Naro è un programmatore specializzato in intelligenza artificiale e designer con competenze avanzate in data analisi, machine learning, deep learning e progettazione UI-UX.
 
-Linguaggi di Programmazione 👨‍💻
-~Python
-~JavaScript
-~C++
+👨‍💻 Linguaggi di Programmazione
 
-Linguaggi Markup 💎
-~Html
-~Css
-
-•Python 🐍
-~ Pandas, TensorFlow, PyTorch, Keras, NumPy, Matplotlib, SQLite3, Flask, Customtkinter, Tkinter, PyQt5, Os, SyS, Threading, Logging,
-Ping3,Subprocess,SciPy,Asyncio, Pyperclip,Csv,
-Smtplib, Requests, Cmath, Theano , Scikit-learn,ping3,ecc..
-
-•Certificazioni 📄
-
-~AWS Certificate: Foundamentals  of Machine Learning and Artificial Intelligence 
-
-~AWS Certificate: Planning a Machine Learning Project
-
-~AWS Certificate: Cybersecurity for Small Business Owners
-
-~OpenCv Certificate: Keras Tensorflow Developer 
-
-~Boolean Certificate: Web Development 
-
-~Aulab Certificate: Web Designer
-
-~Google Badge:  1
-
-~Microsoft Badge: 22
-
-~ Certificate : Microsoft PowerPoint (advanced)
-
-• Competenze🖥️
-~Data-Analisi
-~Data-Scientist
--Machine-learning
--Deep-learning
--Designer
--Web Developer 
-- Intelligenza Artificiale
-
-• Lingua:
-~ Italiano 🇮🇹
-~ Inglese 🏴󠁧󠁢󠁥󠁮󠁧󠁿
-
-• UI/UX Design: 
-~ Adobe
-~Canva
-~ Figma 
+• Python
+• JavaScript
+• C++
+• C#
+• TypeScript
 
 
-• Produttività & Comunicazioni:
-~ PowerPoint 
-~Word
-~Excel
+💎 Linguaggi Markup
 
+• HTML
+• CSS
+
+
+📄 Certificazioni
+
+Amazon Web Services
+
+• AWS Certificate: Machine Learning Specialty
+• AWS Certificate: Machine Learning Engineer Certificate
+• AWS Certificate: Fundamentals of Machine Learning and Artificial Intelligence
+• AWS Certificate: AI Practitioner
+• AWS Certificate: Introduction to Machine Learning Art of the Possible
+• AWS Certificate: Machine Learning Essentials for Business and Technical Decision Makers
+• AWS Certificate: Planning a Machine Learning Project
+• AWS Certificate: Machine Learning Terminology and Process
+• AWS Certificate: Machine Learning Exam Basics
+• AWS Certificate: Monitoring and Alerting
+• AWS Certificate: Migrate SQL Server Databases to Aurora
+• AWS Certificate: Cybersecurity for Small Business Owners
+• AWS Badge: Well-Architected
+
+
+OpenCV
+
+• OpenCV Certificate: Keras TensorFlow Developer
+
+
+Boolean
+
+• Boolean Certificate: Web Development
+
+
+Aulab
+
+• Aulab Certificate: Web Designer
+
+
+Google
+
+• Google Badge: Machine Learning
+• Google Badge: Introduction to Gemini for Google Workspace
+• Google Badge: Professional Machine Learning Engineer Study Guide
+
+
+Microsoft
+
+• Microsoft Badge: 27
+
+
+Canva
+
+• Canva Certificate: Graphic Design Essentials
+
+
+Study Section
+
+• Certificate: Microsoft PowerPoint (advanced)
+
+
+📚 Altri Corsi
+
+• Machine Learning with Python
+• Responsive Web Design
+
+
+💻 Competenze
+
+• Data Analysis
+• Data Scientist
+• Machine Learning
+• Deep Learning
+• Designer
+• Web Developer
+• Intelligenza Artificiale
+
+
+🌍 Lingue
+
+• Italiano 🇮🇹
+• Inglese 🇬🇧
+
+
+🎨 UI/UX Design
+
+• Canva
+
+
+⚙️ Produttività & Divertimento
+
+• PowerPoint
+• Word
+
+
+🌐 Social
+
+• GitHub → Salvatore Naro
+• Medium → Salvatore Naro
+• X → Salvatore Naro
+• Kaggle → Salvatore Naro
